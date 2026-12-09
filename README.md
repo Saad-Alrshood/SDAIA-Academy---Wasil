@@ -1,4 +1,4 @@
-W# Wasil – AI-Powered Transit Assistant
+Wasil – AI-Powered Transit Assistant
 
 Wasil is an educational AI assistant developed for a fictional public transportation authority called Darb Transit Authority.
 
