@@ -1,115 +1,72 @@
-Wasil – AI-Powered Public Transport Passenger Assistant
+W# Wasil – AI-Powered Transit Assistant
 
-Project Overview
+Wasil is an educational AI assistant developed for a fictional public transportation authority called Darb Transit Authority.
 
-Wasil is a bilingual AI-powered passenger assistant developed as an educational project for the SDAIA Academy AE-203 course, Building AI Agent Systems.
+The project demonstrates how an AI assistant can support passengers by:
 
-The project simulates a digital customer service assistant for Darb Transit Authority, a fictional public transport authority. It helps passengers in both Arabic and English by answering trip-related questions, retrieving information from transport policies, and creating complaint tickets in a simulated environment.
+- Answering passenger questions in Arabic and English.
+- Checking trip status using tool calling.
+- Retrieving fare and refund policy information using Retrieval-Augmented Generation (RAG).
+- Creating simulated support tickets for passenger complaints.
+- Asking for clarification when information is missing instead of making assumptions.
+- Applying safety checks and evaluating response quality.
 
-Wasil is designed to handle passenger requests through a combination of language understanding, tool calling, and retrieval-augmented generation (RAG).
+## Technologies and Concepts
 
-Problem Statement
+- Python
+- AI Agents
+- Tool Calling
+- Retrieval-Augmented Generation (RAG)
+- FastAPI
+- Evaluation and Testing
+- AI Safety
 
-Public transport inquiries may involve multiple tasks within a single message. For example, a passenger may ask about a delayed trip, whether they are eligible for a refund, and how to submit a complaint.
+## Repository Structure
 
-Handling such requests requires the assistant to:
+```text
+SDAIA-Academy---Wasil/
+│
+├── README.md
+├── Saad_Alrshood_Wasil_SDAIAAcademy.ipynb
+├── cases.json
+├── darb.py
+├── llm.py
+├── project.json
+├── pyproject.toml
+├── requirements.txt
+├── runs.jsonl
+├── student_service.py
+├── uv.lock
+├── verify_service.py
+└── wasil.py
+```
 
-Identify the relevant trip and verify its status.
+## File Descriptions
 
-Retrieve the applicable fare or refund policy.
+| File | Description |
+|---|---|
+| `README.md` | Project overview and documentation. |
+| `Saad_Alrshood_Wasil_SDAIAAcademy.ipynb` | Main Google Colab notebook containing the project implementation and learning activities. |
+| `cases.json` | Test cases used to evaluate the assistant. |
+| `darb.py` | Darb transit-related functionality and simulated data. |
+| `llm.py` | Language model interface and response handling. |
+| `project.json` | Project configuration and metadata. |
+| `pyproject.toml` | Python project configuration and dependencies. |
+| `requirements.txt` | Required Python packages. |
+| `runs.jsonl` | Recorded execution and evaluation results. |
+| `student_service.py` | Student service API implementation. |
+| `uv.lock` | Locked dependency versions. |
+| `verify_service.py` | Service verification and validation tests. |
+| `wasil.py` | Main Wasil assistant logic and workflow. |
 
-Create a complaint ticket when requested and when sufficient information is available.
+## Safety and Limitations
 
-Ask for clarification or abstain when the available information is insufficient.
+- Uses synthetic data and a fictional transportation authority.
+- Does not connect to real transportation systems.
+- Does not automatically approve or process refunds.
+- Provides policy information and refers decisions to the appropriate staff.
 
-Wasil brings these tasks together into one assistant workflow.
-
-Key Features
-
-Bilingual Support: Understands and responds to passenger inquiries in Arabic and English.
-
-Trip Status Lookup: Uses the get_trip_status tool to retrieve trip information.
-
-Policy Information Retrieval: Uses RAG to search policy documents and provide answers supported by source references.
-
-Complaint Registration: Uses the create_ticket tool to create simulated complaint tickets and return a ticket reference when successful.
-
-Structured Information Extraction: Extracts relevant details such as route, date, complaint type, and refund requests.
-
-Controlled Agent Execution: Applies a configurable maximum number of agent steps.
-
-Abstention and Clarification: Requests missing information or declines to answer when evidence is insufficient.
-
-Safety Controls: Tests handling of synthetic personal information, malicious instructions, and out-of-scope requests.
-
-How It Works
-
-Wasil follows a structured workflow:
-
-Receives a passenger message in Arabic or English.
-
-Identifies the passenger's intent and extracts relevant information.
-
-Validates the extracted information before executing an action.
-
-Calls the appropriate tool to check trip status or register a complaint.
-
-Retrieves relevant policy passages when answering policy-related questions.
-
-Generates a response based on verified tool results and retrieved documents.
-
-Abstains or requests clarification when the available evidence is insufficient.
-
-Technology and Concepts
-
-Python
-
-AI Agents and Tool Calling
-
-Retrieval-Augmented Generation (RAG)
-
-FastAPI
-
-Structured Data Extraction and Validation
-
-Agent Workflow Evaluation
-
-Safety and Input/Output Validation
-
-Git and GitHub
-
-Google Colab
-
-Evaluation and Testing
-
-The project includes a reference evaluation set of at least 40 cases covering:
-
-Passenger information extraction.
-
-Tool execution and error handling.
-
-Policy-based answers and source citations.
-
-Abstention when sufficient evidence is unavailable.
-
-Safety and input validation.
-
-The evaluation process also examines agent execution limits, response quality, and the impact of configuration changes.
-
-Project Scope and Limitations
-
-Wasil is an educational prototype built using fully synthetic data for the fictional Darb Transit Authority.
-
-The project operates in a simulated environment without requiring a live model provider API key. Trip information and complaint registration are simulated.
-
-It does not process actual refunds, connect to real transport ticketing systems, or provide a production service to the public.
-
-Further validation, integration with real data sources, security reviews, and operational approvals would be required before any real-world deployment.
-
-Training Program
-
-Developed as part of the SDAIA Academy AE-203 – Building AI Agent Systems training program.
-
+**Note:** This project is an educational simulation developed as part of the SDAIA Academy learning activities.
 References
 https://github.com/SDAIAAcademy
 https://github.com/SDAIAAcademy/ae-203
