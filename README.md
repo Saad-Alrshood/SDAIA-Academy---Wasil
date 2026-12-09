@@ -69,7 +69,9 @@ SDAIA-Academy---Wasil/
 **Note:** This project is an educational simulation developed as part of the SDAIA Academy learning activities.
 References
 https://github.com/SDAIAAcademy
+
 https://github.com/SDAIAAcademy/ae-203
+
 https://sdaiaacademy.github.io/ae-203
 # واصل | Wasil
 
